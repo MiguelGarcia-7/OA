@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pypdf
+sentence-transformers
+numpy
+torch
+huggingface_hub
+python-docx
+openpyxl
